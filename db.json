@@ -1,0 +1,39 @@
+{
+  "profile": {
+    "name": "Astrid Avril Mongi",
+    "photo": "pic1.jpeg",
+    "title": "Curriculum Vitae (CV)",
+    "about": "Saya adalah seorang pengembang web yang berfokus pada pembuatan tampilan website yang responsif, modern, dan menarik menggunakan React dan Tailwind CSS. Saya memiliki ketertarikan pada desain antarmuka yang bersih dan user-friendly.",
+    "personal": {
+      "alamat": "Airmadidi, Minahasa Utara",
+      "email": "astridmongi01@gmail.com",
+      "telepon": "0895-3952-69490",
+      "tanggal_lahir": "Manado, 01 April 2006"
+    },
+    "education": [
+      {
+        "institusi": "Universitas Klabat",
+        "jurusan": "Sistem Informasi",
+        "tahun": "2024 - Sekarang"
+      },
+      {
+        "institusi": "SMA UNKLAB",
+        "jurusan": "IPA",
+        "tahun": "2021 - 2024"
+      },
+      {
+        "institusi": "SMP Advent 1 Tikala",
+        "tahun": "2018 - 2021"
+      },
+      {
+        "institusi": "SD GMIM Seretan",
+        "tahun": "2012 - 2018"
+      }
+    ],
+    "skills": [
+      "HTML, CSS, JavaScript",
+      "Git & GitHub",
+      "Responsive Design"
+    ]
+  }
+}
